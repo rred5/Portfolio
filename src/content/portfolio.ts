@@ -104,7 +104,7 @@ export const items: Item[] = [
     summary: 'A solo-built knowledge graph for company documents.',
     description:
       'Turns company documents into a source-linked knowledge graph for AI agents. An LLM extracts each fact with its source and authority (policy or tribal knowledge).',
-    tech: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'Vercel'],
+    tech: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'Voyage AI', 'Vercel'],
     highlights: [
       'A measured 0.75 merge threshold replaced a guessed 0.85 that missed a duplicate',
       '27 unit tests and a separate dev database keep tests away from production data',
@@ -139,12 +139,12 @@ export const items: Item[] = [
     dates: { start: '2026-08' },
     summary: 'A website for queueing benchmark jobs on a shared phone.',
     description:
-      "Teammates queue jobs on the team's Snapdragon phone from a website instead of using USB and adb. Live since October 2026, with sign-in limited to team members.",
+      "Lets teammates queue jobs on the team's Snapdragon phone from a website instead of using USB and adb. Live since October 2026, with sign-in limited to team members.",
     tech: ['Kotlin', 'FastAPI', 'Supabase', 'React', 'Vercel'],
     highlights: [
       'Kotlin worker app runs each job on the phone\'s CPU, GPU or NPU',
       'FastAPI and Supabase queue with Google sign-in; React site on Vercel',
-      'First cloud job completed all 100 runs (10 images × 10 repetitions)',
+      'Hundreds of image-detection runs so far, with 197 automated tests',
     ],
     links: { other: [{ label: 'Live site (team only)', url: 'https://lpcvc-phone-bench-app-server.vercel.app' }] },
   },
@@ -177,8 +177,8 @@ export const items: Item[] = [
     kind: 'experience',
     company: 'Purdue University',
     role: 'B.S. in Computer Science',
-    dates: { start: '2025-08', end: '2029-05' },
-    summary: 'Expected graduation May 2029.',
+    dates: { start: '2025-08', end: '2028-05' },
+    summary: 'Expected graduation May 2028.',
     bullets: ['GPA: 3.44/4.0'],
   },
   {
@@ -231,7 +231,6 @@ export const items: Item[] = [
       { name: 'Node.js' },
       { name: 'FastAPI' },
       { name: 'Prisma' },
-      { name: 'PostgreSQL' },
       { name: 'Supabase' },
       { name: 'Vercel' },
       { name: 'Tailwind CSS' },
@@ -252,6 +251,7 @@ export const items: Item[] = [
       { name: 'Hugging Face Transformers / PEFT (LoRA)' },
       { name: 'Qualcomm AI Hub / QAIRT' },
       { name: 'Slurm' },
+      { name: 'Voyage AI' },
       { name: 'Knowledge graphs' },
       { name: 'TensorFlow' },
       { name: 'matplotlib' },
@@ -282,7 +282,7 @@ export const items: Item[] = [
     tag: 'Who I am',
     kind: 'about',
     heading: 'Who I am',
-    body: "I'm a computer science student at Purdue (B.S., expected May 2029) who builds AI products and the systems behind them. I'm most interested in source-grounded agents, coding tools, and the places AI meets robotics and infrastructure.\n\nI move quickly, then stay with the details that make a system useful and reliable.",
+    body: "I'm a computer science student at Purdue (B.S., expected May 2028) who builds AI products and the systems behind them. I'm most interested in source-grounded agents, coding tools, and the places AI meets robotics and infrastructure.\n\nI move quickly, then stay with the details that make a system useful and reliable.",
   },
   {
     id: 'awards',
